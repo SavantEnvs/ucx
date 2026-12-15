@@ -1,0 +1,3 @@
+TLS=tcp,self
+NET_DEVICES=lo,eth0
+RNDV_THRESH=8k

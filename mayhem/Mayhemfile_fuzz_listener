@@ -1,0 +1,7 @@
+project: savantenvs/ucx
+target: fuzz_listener
+
+cmds:
+  - cmd: /mayhem/mayhem/out/fuzz_listener
+    libfuzzer: true
+    timeout: 5

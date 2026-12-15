@@ -1,0 +1,11 @@
+project: savantenvs/ucx
+target: fuzz_read_profile
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_read_profile/testsuite
+
+cmds:
+  - cmd: /mayhem/mayhem/out/fuzz_read_profile
+    libfuzzer: true
+    timeout: 5

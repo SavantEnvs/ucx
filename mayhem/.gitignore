@@ -1,0 +1,4 @@
+# Build trees written by mayhem/build.sh (out-of-tree autotools builds + outputs).
+/out-fuzz/
+/out-test/
+/out/

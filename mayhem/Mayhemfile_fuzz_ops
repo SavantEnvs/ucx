@@ -1,0 +1,7 @@
+project: savantenvs/ucx
+target: fuzz_ops
+
+cmds:
+  - cmd: /mayhem/mayhem/out/fuzz_ops
+    libfuzzer: true
+    timeout: 5
