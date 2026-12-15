@@ -1,0 +1,11 @@
+project: savantenvs/ucx
+target: fuzz_tcp_peer
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_tcp_peer/testsuite
+
+cmds:
+  - cmd: /mayhem/mayhem/out/fuzz_tcp_peer
+    libfuzzer: true
+    timeout: 5
